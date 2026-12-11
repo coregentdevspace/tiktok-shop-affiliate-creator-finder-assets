@@ -1,0 +1,1828 @@
+[
+  {
+    "creatorId": "6794212752015705093",
+    "secUserId": "MS4wLjABAAAAvUq171LsRcV510QQZJEKzm6ba6CFFvnSXXA-e7lLAdm3Maw8vM-eC5pOw5sjEhfR",
+    "username": "paulaschoice",
+    "profileUrl": "https://www.tiktok.com/@paulaschoice",
+    "displayName": "Paula's Choice",
+    "followers": 193825,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "showcase_present",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 20,
+    "commerceEvidenceScore": 80,
+    "overallReviewPriorityScore": 56,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 80,
+        "showcase": 80,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 20,
+        "phraseInProfile": 0,
+        "keywordWords": 0,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Public TikTok Shop showcase shown on the profile; keyword relevance is weak; sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "6794212752015705093",
+        "observedAt": "2026-12-11T06:44:23.863Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:23.863Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:23.863Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:23.863Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 2,
+        "observedAt": "2026-12-11T06:44:23.863Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:23.863Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "6620079008561758210",
+    "secUserId": "MS4wLjABAAAAeYbKzESM0xnJtvm4ugOuShklownPDdR6zQkWpQFKQ8csDNzcXHhapCDdaRnAEPM8",
+    "username": "skincaredungcach.byson",
+    "profileUrl": "https://www.tiktok.com/@skincaredungcach.byson",
+    "displayName": "Skincare Đúng Cách",
+    "followers": 650162,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "showcase_present",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 87,
+    "commerceEvidenceScore": 80,
+    "overallReviewPriorityScore": 83,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 80,
+        "showcase": 80,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 87,
+        "phraseInProfile": 60,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "skincare"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Public TikTok Shop showcase shown on the profile; keyword relevance is strong (profile mentions: skincare); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "6620079008561758210",
+        "observedAt": "2026-12-11T06:44:23.892Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:23.892Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:23.892Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:23.892Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:23.892Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:23.892Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "7241514068543734785",
+    "secUserId": "MS4wLjABAAAANsN9yiV2ExlyHklJHx6zwSIx9W-fcve8fYVR7z99RymzPlKyjJOBaXoSjMpmEueX",
+    "username": "kitchengadgets11",
+    "profileUrl": "https://www.tiktok.com/@kitchengadgets11",
+    "displayName": "Fryiafed -Tech",
+    "followers": 190064,
+    "sourceKeywords": [
+      "kitchen gadgets"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "showcase_present",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 93,
+    "commerceEvidenceScore": 80,
+    "overallReviewPriorityScore": 85,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 80,
+        "showcase": 80,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 93,
+        "phraseInProfile": 60,
+        "keywordWords": 13,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "kitchen gadgets"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Public TikTok Shop showcase shown on the profile; keyword relevance is strong (profile mentions: kitchen gadgets); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "7241514068543734785",
+        "observedAt": "2026-12-11T06:44:23.987Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:23.987Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:23.987Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:23.987Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:23.987Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:23.987Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "7493537717876229162",
+    "secUserId": "MS4wLjABAAAAMU7PIDtcaxH4TUCocv5vWb_HITx5bXmX73psSPFG0pFgVxBXE2SbAz5Jo1dEtNxw",
+    "username": "viral.kitchen.tools",
+    "profileUrl": "https://www.tiktok.com/@viral.kitchen.tools",
+    "displayName": "Kitchen Gadgets",
+    "followers": 10538,
+    "sourceKeywords": [
+      "kitchen gadgets"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "no_public_evidence",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 93,
+    "commerceEvidenceScore": 0,
+    "overallReviewPriorityScore": 37,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 0,
+        "showcase": 0,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 93,
+        "phraseInProfile": 60,
+        "keywordWords": 13,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "kitchen gadgets"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Profile retrieved with no public Shop showcase (not proof the creator never sells or affiliates); keyword relevance is strong (profile mentions: kitchen gadgets); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "7493537717876229162",
+        "observedAt": "2026-12-11T06:44:25.089Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": null,
+        "observedAt": "2026-12-11T06:44:25.089Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:25.089Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:25.089Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:25.089Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:25.089Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "7305250345171862571",
+    "secUserId": "MS4wLjABAAAAsEhL5r7WbaXKURp7QwsTMJvL0j0enJj3qXnJWbrpTTN0znCNOJjPcJb4QkC05zEj",
+    "username": "kitchengadgets236",
+    "profileUrl": "https://www.tiktok.com/@kitchengadgets236",
+    "displayName": "Kitchen Gadgets",
+    "followers": 13963,
+    "sourceKeywords": [
+      "kitchen gadgets"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "no_public_evidence",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 93,
+    "commerceEvidenceScore": 0,
+    "overallReviewPriorityScore": 37,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 0,
+        "showcase": 0,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 93,
+        "phraseInProfile": 60,
+        "keywordWords": 13,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "kitchen gadgets"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Profile retrieved with no public Shop showcase (not proof the creator never sells or affiliates); keyword relevance is strong (profile mentions: kitchen gadgets); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "7305250345171862571",
+        "observedAt": "2026-12-11T06:44:25.113Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": null,
+        "observedAt": "2026-12-11T06:44:25.113Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:25.113Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:25.113Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:25.113Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:25.113Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "6784986101616002053",
+    "secUserId": "MS4wLjABAAAAY0Y4FIu_7uoBTh-ECQqblf_szmFCX3HUi-xy_Cmk4ZLKvHQwmTkZfnzsY2f-QfBM",
+    "username": "dermalogica",
+    "profileUrl": "https://www.tiktok.com/@dermalogica",
+    "displayName": "dermalogica",
+    "followers": 172222,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "showcase_present",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 20,
+    "commerceEvidenceScore": 80,
+    "overallReviewPriorityScore": 56,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 80,
+        "showcase": 80,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 20,
+        "phraseInProfile": 0,
+        "keywordWords": 0,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Public TikTok Shop showcase shown on the profile; keyword relevance is weak; sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "6784986101616002053",
+        "observedAt": "2026-12-11T06:44:25.519Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:25.519Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:25.519Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:25.519Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 2,
+        "observedAt": "2026-12-11T06:44:25.519Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:25.519Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "6735157991278806022",
+    "secUserId": "MS4wLjABAAAAx3aZW3dvQLaoByjOR0QhFFkF7wXovAPgSsnfFsZKcES0-ReiNBNAZI6dcGGex5Wf",
+    "username": "drvanitarattan",
+    "profileUrl": "https://www.tiktok.com/@drvanitarattan",
+    "displayName": "SkincareByDrV",
+    "followers": 1492040,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "no_public_evidence",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 27,
+    "commerceEvidenceScore": 0,
+    "overallReviewPriorityScore": 11,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 0,
+        "showcase": 0,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 27,
+        "phraseInProfile": 0,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Profile retrieved with no public Shop showcase (not proof the creator never sells or affiliates); keyword relevance is weak; sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "6735157991278806022",
+        "observedAt": "2026-12-11T06:44:26.267Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": null,
+        "observedAt": "2026-12-11T06:44:26.267Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:26.267Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:26.267Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:26.267Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:26.267Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "7176549698404238378",
+    "secUserId": "MS4wLjABAAAAaLc5G0foyRuqSo1mjXcq79MPvl_YcdXnSQkka2QN4IRPnW96gislsmoQMR8lB-1u",
+    "username": "ourkitchengadgets",
+    "profileUrl": "https://www.tiktok.com/@ourkitchengadgets",
+    "displayName": "Our kitchen",
+    "followers": 50138,
+    "sourceKeywords": [
+      "kitchen gadgets"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "showcase_present",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 93,
+    "commerceEvidenceScore": 80,
+    "overallReviewPriorityScore": 85,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 80,
+        "showcase": 80,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 93,
+        "phraseInProfile": 60,
+        "keywordWords": 13,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "kitchen gadgets"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Public TikTok Shop showcase shown on the profile; keyword relevance is strong (profile mentions: kitchen gadgets); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "7176549698404238378",
+        "observedAt": "2026-12-11T06:44:26.902Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:26.902Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:26.902Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:26.902Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:26.902Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:26.902Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "6985599821076939782",
+    "secUserId": "MS4wLjABAAAAyjXdOMHTTk3w27q_R1OMNGrnDEfgBynMz99FtGI_jhOSOi-ijH3lYsAw2cS6wM0y",
+    "username": "skincarewithmorgan",
+    "profileUrl": "https://www.tiktok.com/@skincarewithmorgan",
+    "displayName": "skincarewithmorgan",
+    "followers": 839038,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "showcase_present",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 27,
+    "commerceEvidenceScore": 80,
+    "overallReviewPriorityScore": 59,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 80,
+        "showcase": 80,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 27,
+        "phraseInProfile": 0,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Public TikTok Shop showcase shown on the profile; keyword relevance is weak; sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "6985599821076939782",
+        "observedAt": "2026-12-11T06:44:27.121Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:27.121Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:27.121Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:27.121Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:27.121Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:27.121Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "7400362267223671825",
+    "secUserId": "MS4wLjABAAAAjD2SNFVxsrhyD0B1Idw1eHchMMI1JdgPiB_KTxHywF8y-w_pSzlG1_J4j8DIDOov",
+    "username": "kitchengadgets1313",
+    "profileUrl": "https://www.tiktok.com/@kitchengadgets1313",
+    "displayName": "kitchengadgets1313",
+    "followers": 22450,
+    "sourceKeywords": [
+      "kitchen gadgets"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "showcase_present",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 93,
+    "commerceEvidenceScore": 80,
+    "overallReviewPriorityScore": 85,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 80,
+        "showcase": 80,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 93,
+        "phraseInProfile": 60,
+        "keywordWords": 13,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "kitchen gadgets"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Public TikTok Shop showcase shown on the profile; keyword relevance is strong (profile mentions: kitchen gadgets); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "7400362267223671825",
+        "observedAt": "2026-12-11T06:44:27.584Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:27.584Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:27.584Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:27.584Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:27.584Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:27.584Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "61518720577130496",
+    "secUserId": "MS4wLjABAAAAtZ3kkcrxX5n3b2smx1OZ2NvKRK-vfX6cH1ldV4utJ90yzPfv4h13qUr5FyEbRPXJ",
+    "username": "ongiel",
+    "profileUrl": "https://www.tiktok.com/@ongiel",
+    "displayName": "Skincare w/ Jan Angelo",
+    "followers": 501811,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "showcase_present",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 87,
+    "commerceEvidenceScore": 80,
+    "overallReviewPriorityScore": 83,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 80,
+        "showcase": 80,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 87,
+        "phraseInProfile": 60,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "skincare"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Public TikTok Shop showcase shown on the profile; keyword relevance is strong (profile mentions: skincare); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "61518720577130496",
+        "observedAt": "2026-12-11T06:44:28.492Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:28.492Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:28.492Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:28.492Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:28.492Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:28.492Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "7103536806137873435",
+    "secUserId": "MS4wLjABAAAAbP_JRA2quzVG5THg3lbuqH_66rFgTgtUftRTVZYd46HnR7u9zkx4626saEBoLQhA",
+    "username": "dosenskincare",
+    "profileUrl": "https://www.tiktok.com/@dosenskincare",
+    "displayName": "DosenSkincare",
+    "followers": 906306,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "showcase_present",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 27,
+    "commerceEvidenceScore": 80,
+    "overallReviewPriorityScore": 59,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 80,
+        "showcase": 80,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 27,
+        "phraseInProfile": 0,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Public TikTok Shop showcase shown on the profile; keyword relevance is weak; sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "7103536806137873435",
+        "observedAt": "2026-12-11T06:44:28.920Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:28.920Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:28.920Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:28.920Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:28.920Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:28.920Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "7139631289313379334",
+    "secUserId": "MS4wLjABAAAAzSwnXlaYbLPlvT-s59lU4qeqpULApUcupmLkE0EAHUlsB6963-bj0HPDD5HMLIJQ",
+    "username": "by.fannys",
+    "profileUrl": "https://www.tiktok.com/@by.fannys",
+    "displayName": "Fanny | skincare & ASMR ☁️",
+    "followers": 6039045,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "no_public_evidence",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 87,
+    "commerceEvidenceScore": 0,
+    "overallReviewPriorityScore": 35,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 0,
+        "showcase": 0,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 87,
+        "phraseInProfile": 60,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "skincare"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Profile retrieved with no public Shop showcase (not proof the creator never sells or affiliates); keyword relevance is strong (profile mentions: skincare); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "7139631289313379334",
+        "observedAt": "2026-12-11T06:44:30.252Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": null,
+        "observedAt": "2026-12-11T06:44:30.252Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:30.252Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:30.252Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:30.252Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:30.252Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "7158354972757181467",
+    "secUserId": "MS4wLjABAAAA6eDqf-dl_3JELhStU4CradrvDkujA4nJTK9RQ8oM9MQ966Bu4YMHshiuxL3bQ5GP",
+    "username": "gmeelan.th.skincare",
+    "profileUrl": "https://www.tiktok.com/@gmeelan.th.skincare",
+    "displayName": "GMEELAN.TH.SKINCARE",
+    "followers": 559612,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "showcase_present",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 87,
+    "commerceEvidenceScore": 80,
+    "overallReviewPriorityScore": 83,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 80,
+        "showcase": 80,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 87,
+        "phraseInProfile": 60,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "skincare"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Public TikTok Shop showcase shown on the profile; keyword relevance is strong (profile mentions: skincare); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "7158354972757181467",
+        "observedAt": "2026-12-11T06:44:30.296Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:30.296Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:30.296Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:30.296Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:30.296Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:30.296Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "7502607921702241298",
+    "secUserId": "MS4wLjABAAAAwPYN3-i2lMh1e7Qj5x5EhpVSkE_rf0fBaYAfOtTREQPkurDSSiyFfGfX-WXPBDC6",
+    "username": "yearsyoungerskincare_spa",
+    "profileUrl": "https://www.tiktok.com/@yearsyoungerskincare_spa",
+    "displayName": "Years Younger Skincare Medspa",
+    "followers": 469677,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "no_public_evidence",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 87,
+    "commerceEvidenceScore": 0,
+    "overallReviewPriorityScore": 35,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 0,
+        "showcase": 0,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 87,
+        "phraseInProfile": 60,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "skincare"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Profile retrieved with no public Shop showcase (not proof the creator never sells or affiliates); keyword relevance is strong (profile mentions: skincare); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "7502607921702241298",
+        "observedAt": "2026-12-11T06:44:31.739Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": null,
+        "observedAt": "2026-12-11T06:44:31.739Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:31.739Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:31.739Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:31.739Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:31.739Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "7436882685748364321",
+    "secUserId": "MS4wLjABAAAAmckLIuxrX1SKuIHtmxwoemVZewKB7v_kKOwuBNkOhHFqw3OAGk_SAYBWA6Ci3o3g",
+    "username": "femxeey_backup",
+    "profileUrl": "https://www.tiktok.com/@femxeey_backup",
+    "displayName": "Skincare|Wellnes|Gombe",
+    "followers": 19803,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "no_public_evidence",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 87,
+    "commerceEvidenceScore": 0,
+    "overallReviewPriorityScore": 35,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 0,
+        "showcase": 0,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 87,
+        "phraseInProfile": 60,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "skincare"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Profile retrieved with no public Shop showcase (not proof the creator never sells or affiliates); keyword relevance is strong (profile mentions: skincare); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "7436882685748364321",
+        "observedAt": "2026-12-11T06:44:32.293Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": null,
+        "observedAt": "2026-12-11T06:44:32.293Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:32.293Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:32.293Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:32.293Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:32.293Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "6979447245037945883",
+    "secUserId": "MS4wLjABAAAA7_1ds9ZnK8tsQrvpuoOo-o7M414gmQuUYrDJI0da18VTZh81sBkAUyre9RYIge3A",
+    "username": "kitchen_in_china",
+    "profileUrl": "https://www.tiktok.com/@kitchen_in_china",
+    "displayName": "Kitchen in China",
+    "followers": 149797,
+    "sourceKeywords": [
+      "kitchen gadgets"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "no_public_evidence",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 27,
+    "commerceEvidenceScore": 0,
+    "overallReviewPriorityScore": 11,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 0,
+        "showcase": 0,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 27,
+        "phraseInProfile": 0,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Profile retrieved with no public Shop showcase (not proof the creator never sells or affiliates); keyword relevance is weak; sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "6979447245037945883",
+        "observedAt": "2026-12-11T06:44:33.714Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": null,
+        "observedAt": "2026-12-11T06:44:33.714Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:33.714Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:33.714Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:33.714Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:33.714Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "6913270455169041409",
+    "secUserId": "MS4wLjABAAAA8No6_rATG8x4zWkAoDU2Gy17EvvrozacysQy9jf0Z--6GYLXMHQP9bU6PXqIZjO6",
+    "username": "skincarebylouisoff",
+    "profileUrl": "https://www.tiktok.com/@skincarebylouisoff",
+    "displayName": "LOUIS | ESTHÉTICIEN 🌟",
+    "followers": 1131129,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "no_public_evidence",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 27,
+    "commerceEvidenceScore": 0,
+    "overallReviewPriorityScore": 11,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 0,
+        "showcase": 0,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 27,
+        "phraseInProfile": 0,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Profile retrieved with no public Shop showcase (not proof the creator never sells or affiliates); keyword relevance is weak; sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "6913270455169041409",
+        "observedAt": "2026-12-11T06:44:34.024Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": null,
+        "observedAt": "2026-12-11T06:44:34.024Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:34.024Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:34.024Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:34.024Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:34.024Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "6964041011337659393",
+    "secUserId": "MS4wLjABAAAAeLZlEXEVqXBveEt0S9QFWsjrQqD4EOF93zqYGrs3Yj2Xb0UFh3a280I9lNlXLQF-",
+    "username": "davienaskincarestore.ayu",
+    "profileUrl": "https://www.tiktok.com/@davienaskincarestore.ayu",
+    "displayName": "DAVIENA SKINCARE AYU",
+    "followers": 474212,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "showcase_present",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 87,
+    "commerceEvidenceScore": 80,
+    "overallReviewPriorityScore": 83,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 80,
+        "showcase": 80,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 87,
+        "phraseInProfile": 60,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "skincare"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Public TikTok Shop showcase shown on the profile; keyword relevance is strong (profile mentions: skincare); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "6964041011337659393",
+        "observedAt": "2026-12-11T06:44:34.193Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:34.193Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:34.193Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:34.193Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:34.193Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:34.193Z",
+    "schemaVersion": "2.0"
+  },
+  {
+    "creatorId": "7242284736688030726",
+    "secUserId": "MS4wLjABAAAAfMUI6JP2Rgg1UGgnLDuz0q40IryaCeCQEB0I87KuF1mkf540Naj9OTDIYpagZL2s",
+    "username": "ownerumialfatih",
+    "profileUrl": "https://www.tiktok.com/@ownerumialfatih",
+    "displayName": "UMi Al-Fatih Skincare",
+    "followers": 2994079,
+    "sourceKeywords": [
+      "skincare"
+    ],
+    "discoveryMethod": "keyword_search",
+    "shopActivityStatus": "showcase_present",
+    "verifiedAffiliateStatus": "unknown",
+    "liveCommerceEnabled": false,
+    "observedRegion": null,
+    "nicheMatchScore": 87,
+    "commerceEvidenceScore": 80,
+    "overallReviewPriorityScore": 83,
+    "scoreBreakdown": {
+      "scoringVersion": "2.0",
+      "scoringProfile": "balanced",
+      "weights": {
+        "commerce": 0.6,
+        "niche": 0.4
+      },
+      "overallBasis": "weighted",
+      "commerce": {
+        "total": 80,
+        "showcase": 80,
+        "liveCommerce": 0
+      },
+      "niche": {
+        "total": 87,
+        "phraseInProfile": 60,
+        "keywordWords": 7,
+        "keywordSearchHit": 20,
+        "matchedKeywords": [
+          "skincare"
+        ],
+        "reason": null
+      }
+    },
+    "priorityExplanation": "Public TikTok Shop showcase shown on the profile; keyword relevance is strong (profile mentions: skincare); sales, GMV and official affiliate eligibility are not verified.",
+    "evidence": [
+      {
+        "type": "creator_id_match",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.uid",
+        "observedValue": "7242284736688030726",
+        "observedAt": "2026-12-11T06:44:35.306Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "shop_tab_visible",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.tab_settings.shop_tab.show_shop_tab",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:35.306Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "showcase_link",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.advanced_feature_info[].shop_schema",
+        "observedValue": true,
+        "observedAt": "2026-12-11T06:44:35.306Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "live_commerce",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.live_commerce",
+        "observedValue": false,
+        "observedAt": "2026-12-11T06:44:35.306Z",
+        "confidence": "observed_api_response"
+      },
+      {
+        "type": "commerce_user_level",
+        "sourceEndpoint": "/api/v1/tiktok/app/v3/handler_user_profile",
+        "sourceField": "data.user.commerce_user_level",
+        "observedValue": 0,
+        "observedAt": "2026-12-11T06:44:35.306Z",
+        "confidence": "observed_api_response"
+      }
+    ],
+    "providerRequestCount": 1,
+    "billable": true,
+    "assessmentStatus": "complete",
+    "assessmentError": null,
+    "assessedAt": "2026-12-11T06:44:35.306Z",
+    "schemaVersion": "2.0"
+  }
+]
